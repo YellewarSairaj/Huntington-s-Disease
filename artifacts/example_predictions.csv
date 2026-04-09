@@ -1,0 +1,9 @@
+cag_repeat_count,movement_symptoms,cognitive_decline,behavioral_changes,htt_gene_mutation,predicted_label,predicted_class,proba_healthy,proba_at_risk,proba_disease,explanation
+22.0,0.0,0.0,0.0,0.0,0,Healthy,1.0,0.0,0.0,CAG repeat count is in healthy range (<27); combined symptom burden is low; HTT mutation marker is absent; model predicted class: Healthy
+34.0,0.0,1.0,0.0,0.0,1,At Risk,0.0,1.0,0.0,CAG repeat count is in the at-risk range (27-35); combined symptom burden is low; HTT mutation marker is absent; model predicted class: At Risk
+18.0,0.0,0.0,1.0,0.0,0,Healthy,1.0,0.0,0.0,CAG repeat count is in healthy range (<27); combined symptom burden is low; HTT mutation marker is absent; model predicted class: Healthy
+29.0,0.0,1.0,0.0,1.0,1,At Risk,0.0,1.0,0.0,CAG repeat count is in the at-risk range (27-35); combined symptom burden is low; HTT mutation marker is present; model predicted class: At Risk
+23.0,0.0,0.0,0.0,0.0,0,Healthy,1.0,0.0,0.0,CAG repeat count is in healthy range (<27); combined symptom burden is low; HTT mutation marker is absent; model predicted class: Healthy
+20.0,0.0,0.0,,0.0,0,Healthy,1.0,0.0,0.0,CAG repeat count is in healthy range (<27); combined symptom burden is low; HTT mutation marker is absent; model predicted class: Healthy
+30.0,2.0,0.0,2.0,1.0,1,At Risk,0.0,1.0,0.0,CAG repeat count is in the at-risk range (27-35); combined symptom burden is high; HTT mutation marker is present; model predicted class: At Risk
+13.0,0.0,0.0,0.0,0.0,0,Healthy,1.0,0.0,0.0,CAG repeat count is in healthy range (<27); combined symptom burden is low; HTT mutation marker is absent; model predicted class: Healthy

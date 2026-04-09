@@ -1,0 +1,23 @@
+{
+  "best_model": "Decision Tree",
+  "selected_features": [
+    "cag_repeat_count",
+    "htt_gene_mutation",
+    "cognitive_decline"
+  ],
+  "label_map": {
+    "0": "Healthy",
+    "1": "At Risk",
+    "2": "Disease"
+  },
+  "cross_validation": {
+    "cv_f1_weighted_mean": 0.9924774775494745,
+    "cv_f1_weighted_std": 0.0028321195987216037,
+    "grid_best_f1_weighted": 0.9924774775494745
+  },
+  "best_params": {
+    "model__max_depth": 3,
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 2
+  }
+}
